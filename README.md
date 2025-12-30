@@ -123,3 +123,8 @@ To run your local version of the package and test it, run
 ```bash
 npx .
 ```
+SolidJS to supported frameworks list
+
+One line:
+
+SolidJS component generation is now supported.

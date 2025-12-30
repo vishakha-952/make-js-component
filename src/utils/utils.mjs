@@ -1,4 +1,5 @@
-import * as fs from "fs";
+import * as fs from "fs";import solidWizard from "./frameworks/solid/solid.mjs";
+
 import * as path from "node:path";
 import { configs } from "./configs.cjs";
 import { makeAngularComponent } from "./frameworks/angular/make-angular-component.mjs";
